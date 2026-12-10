@@ -1,8 +1,10 @@
 # frmPrestamos - Biblioteca
 
-**Nombre:** Rotciv R. Ozuna L.
+**Nombre:** Rotciv Ozuna
 
-**Matrícula:** 2025-2501
+**Matricula:** 2025-2501
+
+**Fecha:** 10/12/2026
 
 ---
 
@@ -30,13 +32,17 @@ Aplicación de Windows Forms (C#) que registra el préstamo de un libro y cobra 
 - **Question:** confirmar devolución y salida.
 - **Information:** días de retraso y mora a pagar.
 
-## Caso de prueba
-![Programa en ejecución](Capturas/final1.png)
+## Ejemplo
+Préstamo el 10/12 por 5 días, límite el 15/12. Devuelto el 18/12: 3 días de retraso, mora RD$75.00.
 
-![Programa en ejecución](Capturas/final2.png)
+## Capturas
 
-![Programa en ejecución](Capturas/final3.png)
+![Captura 1](Capturas/final1.png)
 
-![Programa en ejecución](Capturas/final4.png)
+![Captura 2](Capturas/final2.png)
 
-![Programa en ejecución](Capturas/final.5png)
+![Captura 3](Capturas/final3.png)
+
+![Captura 4](Capturas/final4.png)
+
+![Captura 5](Capturas/final5.png)
