@@ -32,10 +32,8 @@ Aplicación de Windows Forms (C#) que registra el préstamo de un libro y cobra 
 - **Question:** confirmar devolución y salida.
 - **Information:** días de retraso y mora a pagar.
 
-## Ejemplo
-Préstamo el 10/12 por 5 días, límite el 15/12. Devuelto el 18/12: 3 días de retraso, mora RD$75.00.
 
-## Capturas
+## Capturas del caso de prueba
 
 ![Captura 1](Capturas/final1.png)
 
