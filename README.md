@@ -31,3 +31,12 @@ Aplicación de Windows Forms (C#) que registra el préstamo de un libro y cobra 
 - **Information:** días de retraso y mora a pagar.
 
 ## Caso de prueba
+![Programa en ejecución](Capturas/final1.png)
+
+![Programa en ejecución](Capturas/final2.png)
+
+![Programa en ejecución](Capturas/final3.png)
+
+![Programa en ejecución](Capturas/final4.png)
+
+![Programa en ejecución](Capturas/final.5png)
